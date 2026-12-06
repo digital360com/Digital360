@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!--
-**Incluia360/Incluia360** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Digital360/Digital360** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
